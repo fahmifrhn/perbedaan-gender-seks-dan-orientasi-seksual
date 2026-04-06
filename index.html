@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Memahami Perbedaan: Jenis Kelamin, Gender, & Orientasi Seksual</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <style>
+        body {
+            background-color: #F8FAFC;
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            color: #1E293B;
+        }
+        .chart-container {
+            position: relative;
+            width: 100%;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+            height: 300px;
+            max-height: 400px;
+        }
+        @media (min-width: 768px) {
+            .chart-container {
+                height: 350px;
+            }
+        }
+        .gradient-text {
+            background: linear-gradient(to right, #06B6D4, #8B5CF6, #EC4899);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .card-hover {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .card-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+        .unicode-icon {
+            font-size: 3rem;
+            line-height: 1;
+            display: inline-block;
+        }
+    </style>
+</head>
+<body class="antialiased pb-20">
+
+    <header class="bg-white shadow-sm sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 flex flex-col md:flex-row items-center justify-between">
+            <h1 class="text-3xl font-extrabold tracking-tight text-gray-900 text-center md:text-left">
+                Spektrum <span class="gradient-text">Identitas Manusia</span>
+            </h1>
+            <nav class="mt-4 md:mt-0 flex space-x-6 text-sm font-medium text-gray-500">
+                <a href="#jenis-kelamin" class="hover:text-[#06B6D4] transition-colors">Jenis Kelamin</a>
+                <a href="#gender" class="hover:text-[#EC4899] transition-colors">Gender</a>
+                <a href="#orientasi" class="hover:text-[#8B5CF6] transition-colors">Orientasi</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+        
+        <section class="mb-16 text-center max-w-3xl mx-auto">
+            <h2 class="text-4xl font-bold mb-6">Tiga Konsep Berbeda, Sering Disalahpahami</h2>
+            <p class="text-lg text-gray-600 leading-relaxed">
+                Masyarakat sering menggunakan istilah jenis kelamin, gender, dan orientasi seksual secara bergantian. Faktanya, ketiganya adalah konsep yang sepenuhnya terpisah dan independen. Infografis ini memecah dimensi biologis, sosial, dan emosional yang membentuk identitas kita.
+            </p>
+        </section>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mb-16">
+            <div class="bg-white rounded-2xl shadow-lg p-8 border-t-4 border-[#06B6D4] card-hover">
+                <div class="flex justify-center mb-4 text-[#06B6D4]">
+                    <span class="unicode-icon">🧬</span>
+                </div>
+                <h3 class="text-2xl font-bold text-center mb-4">Jenis Kelamin (Sex)</h3>
+                <p class="text-gray-600 text-center mb-6">Atribut biologis dan anatomi yang diberikan saat lahir, termasuk kromosom, hormon, dan organ reproduksi.</p>
+                <div class="flex flex-wrap gap-2 justify-center">
+                    <span class="px-3 py-1 bg-cyan-100 text-cyan-800 rounded-full text-xs font-semibold">Objektif</span>
+                    <span class="px-3 py-1 bg-cyan-100 text-cyan-800 rounded-full text-xs font-semibold">Fisik</span>
+                    <span class="px-3 py-1 bg-cyan-100 text-cyan-800 rounded-full text-xs font-semibold">Medis</span>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-2xl shadow-lg p-8 border-t-4 border-[#EC4899] card-hover">
+                <div class="flex justify-center mb-4 text-[#EC4899]">
+                    <span class="unicode-icon">🎭</span>
+                </div>
+                <h3 class="text-2xl font-bold text-center mb-4">Gender</h3>
+                <p class="text-gray-600 text-center mb-6">Peran, perilaku, ekspresi, dan identitas yang dikonstruksikan secara sosial budaya, bukan dari biologis.</p>
+                <div class="flex flex-wrap gap-2 justify-center">
+                    <span class="px-3 py-1 bg-pink-100 text-pink-800 rounded-full text-xs font-semibold">Subjektif</span>
+                    <span class="px-3 py-1 bg-pink-100 text-pink-800 rounded-full text-xs font-semibold">Sosial</span>
+                    <span class="px-3 py-1 bg-pink-100 text-pink-800 rounded-full text-xs font-semibold">Kultural</span>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-2xl shadow-lg p-8 border-t-4 border-[#8B5CF6] card-hover">
+                <div class="flex justify-center mb-4 text-[#8B5CF6]">
+                    <span class="unicode-icon">❤</span>
+                </div>
+                <h3 class="text-2xl font-bold text-center mb-4">Orientasi Seksual</h3>
+                <p class="text-gray-600 text-center mb-6">Ketertarikan emosional, romantis, atau seksual yang mendalam terhadap individu lain.</p>
+                <div class="flex flex-wrap gap-2 justify-center">
+                    <span class="px-3 py-1 bg-purple-100 text-purple-800 rounded-full text-xs font-semibold">Emosional</span>
+                    <span class="px-3 py-1 bg-purple-100 text-purple-800 rounded-full text-xs font-semibold">Romantis</span>
+                    <span class="px-3 py-1 bg-purple-100 text-purple-800 rounded-full text-xs font-semibold">Ketertarikan</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 mb-20">
+            
+            <section id="jenis-kelamin" class="bg-white rounded-2xl shadow-lg p-8">
+                <div class="mb-8">
+                    <h2 class="text-3xl font-bold text-gray-900 mb-4 border-b-2 border-gray-100 pb-4">Jenis Kelamin Biologis</h2>
+                    <p class="text-gray-600 leading-relaxed">
+                        Jenis kelamin biologis bukan hanya biner. Meskipun sebagian besar populasi lahir dengan anatomi yang diklasifikasikan sebagai laki-laki atau perempuan, sekitar 1.7% populasi global lahir dengan sifat interseks (variasi kromosom, gonad, atau anatomi yang tidak sesuai dengan definisi tipikal laki-laki atau perempuan).
+                    </p>
+                </div>
+                <div class="chart-container">
+                    <canvas id="sexChart"></canvas>
+                </div>
+                <p class="text-xs text-gray-400 mt-4 text-center">Data ilustratif yang mewakili perkiraan global kejadian sifat interseks.</p>
+            </section>
+
+            <section id="gender" class="bg-white rounded-2xl shadow-lg p-8">
+                <div class="mb-8">
+                    <h2 class="text-3xl font-bold text-gray-900 mb-4 border-b-2 border-gray-100 pb-4">Ekspresi Gender & Stereotip</h2>
+                    <p class="text-gray-600 leading-relaxed">
+                        Gender adalah sebuah spektrum. Sifat-sifat yang oleh masyarakat dilabeli sebagai "maskulin" atau "feminin" sering kali dimiliki oleh setiap individu dalam kombinasi yang unik, terlepas dari jenis kelamin biologis mereka.
+                    </p>
+                </div>
+                <div class="chart-container">
+                    <canvas id="genderRadarChart"></canvas>
+                </div>
+                <p class="text-xs text-gray-400 mt-4 text-center">Perbandingan representasi stereotip sifat kultural. Individu sesungguhnya memiliki bauran dari semua sifat.</p>
+            </section>
+        </div>
+
+        <section id="orientasi" class="bg-white rounded-2xl shadow-lg p-8 mb-12">
+            <div class="mb-8 max-w-4xl mx-auto text-center">
+                <h2 class="text-3xl font-bold text-gray-900 mb-4">Spektrum Orientasi Seksual</h2>
+                <p class="text-gray-600 leading-relaxed">
+                    Ketertarikan tidak selalu bersifat kaku. Orientasi seksual mencakup berbagai identitas yang menggambarkan kepada siapa seseorang merasa tertarik secara emosional atau romantis. Skala dan keberagaman ini sangat luas.
+                </p>
+            </div>
+            
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                <div class="lg:col-span-8 chart-container">
+                    <canvas id="orientationChart"></canvas>
+                </div>
+                <div class="lg:col-span-4 flex flex-col justify-center space-y-6">
+                    <div class="bg-purple-50 p-4 rounded-xl border border-purple-100">
+                        <h4 class="font-bold text-[#8B5CF6] mb-1">Heteroseksual</h4>
+                        <p class="text-sm text-gray-600">Tertarik pada individu dengan gender berbeda.</p>
+                    </div>
+                    <div class="bg-purple-50 p-4 rounded-xl border border-purple-100">
+                        <h4 class="font-bold text-[#8B5CF6] mb-1">Homoseksual</h4>
+                        <p class="text-sm text-gray-600">Tertarik pada individu dengan gender yang sama.</p>
+                    </div>
+                    <div class="bg-purple-50 p-4 rounded-xl border border-purple-100">
+                        <h4 class="font-bold text-[#8B5CF6] mb-1">Biseksual / Panseksual</h4>
+                        <p class="text-sm text-gray-600">Tertarik pada individu dari lebih dari satu gender, atau ketertarikan tanpa memandang gender.</p>
+                    </div>
+                    <div class="bg-purple-50 p-4 rounded-xl border border-purple-100">
+                        <h4 class="font-bold text-[#8B5CF6] mb-1">Aseksual</h4>
+                        <p class="text-sm text-gray-600">Merasa sedikit atau tidak ada ketertarikan seksual terhadap orang lain.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="bg-slate-900 rounded-2xl shadow-xl p-10 text-white">
+            <h2 class="text-3xl font-bold mb-8 text-center text-white">Independensi Dimensi Identitas</h2>
+            <p class="text-gray-300 mb-10 text-center max-w-3xl mx-auto text-lg">
+                Satu dimensi tidak menentukan dimensi lainnya. Seseorang yang lahir sebagai laki-laki biologis dapat memiliki identitas gender perempuan, ekspresi gender yang androgini, dan orientasi seksual terhadap perempuan. Kombinasinya tidak terbatas.
+            </p>
+            
+            <div class="flex flex-col space-y-8 max-w-4xl mx-auto">
+                <div class="relative">
+                    <div class="flex justify-between text-sm font-semibold mb-2 text-[#06B6D4]">
+                        <span>Jenis Kelamin Biologis</span>
+                    </div>
+                    <div class="h-4 bg-slate-800 rounded-full overflow-hidden flex">
+                        <div class="w-1/3 bg-gradient-to-r from-blue-500 to-transparent opacity-50"></div>
+                        <div class="w-1/3 flex justify-center items-center text-xs text-yellow-500 font-bold">Interseks</div>
+                        <div class="w-1/3 bg-gradient-to-l from-pink-500 to-transparent opacity-50"></div>
+                    </div>
+                    <div class="flex justify-between text-xs mt-2 text-gray-400">
+                        <span>Laki-laki</span>
+                        <span>Perempuan</span>
+                    </div>
+                </div>
+
+                <div class="relative">
+                    <div class="flex justify-between text-sm font-semibold mb-2 text-[#EC4899]">
+                        <span>Identitas Gender</span>
+                    </div>
+                    <div class="h-4 bg-slate-800 rounded-full overflow-hidden flex">
+                        <div class="w-full bg-gradient-to-r from-blue-400 via-purple-500 to-pink-400"></div>
+                    </div>
+                    <div class="flex justify-between text-xs mt-2 text-gray-400">
+                        <span>Pria / Boy</span>
+                        <span>Non-Biner / Genderqueer</span>
+                        <span>Wanita / Girl</span>
+                    </div>
+                </div>
+
+                <div class="relative">
+                    <div class="flex justify-between text-sm font-semibold mb-2 text-[#10B981]">
+                        <span>Ekspresi Gender</span>
+                    </div>
+                    <div class="h-4 bg-slate-800 rounded-full overflow-hidden flex">
+                        <div class="w-full bg-gradient-to-r from-blue-300 via-green-400 to-pink-300"></div>
+                    </div>
+                    <div class="flex justify-between text-xs mt-2 text-gray-400">
+                        <span>Maskulin</span>
+                        <span>Androgini</span>
+                        <span>Feminin</span>
+                    </div>
+                </div>
+
+                <div class="relative">
+                    <div class="flex justify-between text-sm font-semibold mb-2 text-[#8B5CF6]">
+                        <span>Orientasi (Ketertarikan)</span>
+                    </div>
+                    <div class="h-4 bg-slate-800 rounded-full overflow-hidden flex">
+                        <div class="w-full bg-gradient-to-r from-gray-500 via-purple-500 to-red-500"></div>
+                    </div>
+                    <div class="flex justify-between text-xs mt-2 text-gray-400">
+                        <span>Tidak Tertarik (Aseksual)</span>
+                        <span>Biseksual / Panseksual</span>
+                        <span>Tertarik Spesifik</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <div id="metadata-summaries" style="display:none;" data-palette="Vibrant Purple, Pink, Cyan" data-svg="false" data-mermaid="false">
+        Plan Summary: Introduction clarifies terms. Card section breaks down Sex, Gender, Orientation concepts. Visuals use Donut for Sex distribution, Radar for Gender traits, Bar for Orientation spectrum, and custom HTML bars for final independence summary.
+        Chart Choices: Donut (Inform proportion), Radar (Compare subjective traits), Bar (Organize diverse categories).
+        Confirmation: SVG was NOT used. Mermaid JS was NOT used. All icons are standard Unicode.
+    </div>
+
+    <script>
+        const wrapLabels = (labels) => {
+            return labels.map(label => {
+                if (label.length <= 16) return label;
+                const words = label.split(' ');
+                let lines = [];
+                let currentLine = words[0];
+                for (let i = 1; i < words.length; i++) {
+                    if (currentLine.length + words[i].length + 1 <= 16) {
+                        currentLine += ' ' + words[i];
+                    } else {
+                        lines.push(currentLine);
+                        currentLine = words[i];
+                    }
+                }
+                lines.push(currentLine);
+                return lines;
+            });
+        };
+
+        const standardTooltipConfig = {
+            callbacks: {
+                title: function(tooltipItems) {
+                    const item = tooltipItems[0];
+                    let label = item.chart.data.labels[item.dataIndex];
+                    if (Array.isArray(label)) {
+                        return label.join(' ');
+                    } else {
+                        return label;
+                    }
+                }
+            }
+        };
+
+        const ctxSex = document.getElementById('sexChart').getContext('2d');
+        new Chart(ctxSex, {
+            type: 'doughnut',
+            data: {
+                labels: wrapLabels(['Tipikal Laki-laki', 'Tipikal Perempuan', 'Kondisi Interseks']),
+                datasets: [{
+                    data: [49.15, 49.15, 1.7],
+                    backgroundColor: ['#06B6D4', '#EC4899', '#F59E0B'],
+                    borderWidth: 0,
+                    hoverOffset: 4
+                }]
+            },
+            options: {
+                maintainAspectRatio: false,
+                plugins: {
+                    legend: { position: 'bottom' },
+                    tooltip: standardTooltipConfig
+                },
+                cutout: '70%'
+            }
+        });
+
+        const ctxGender = document.getElementById('genderRadarChart').getContext('2d');
+        new Chart(ctxGender, {
+            type: 'radar',
+            data: {
+                labels: wrapLabels(['Ketegasan (Tegas)', 'Empati Sosial', 'Pengambilan Risiko', 'Sikap Kolaboratif', 'Ekspresi Emosi Bebas', 'Kemandirian Fisik']),
+                datasets: [
+                    {
+                        label: 'Ekspektasi Stereotip Maskulin',
+                        data: [9, 3, 8, 4, 3, 9],
+                        borderColor: '#06B6D4',
+                        backgroundColor: 'rgba(6, 182, 212, 0.2)',
+                        pointBackgroundColor: '#06B6D4',
+                        borderWidth: 2
+                    },
+                    {
+                        label: 'Ekspektasi Stereotip Feminin',
+                        data: [3, 9, 3, 9, 9, 4],
+                        borderColor: '#EC4899',
+                        backgroundColor: 'rgba(236, 72, 153, 0.2)',
+                        pointBackgroundColor: '#EC4899',
+                        borderWidth: 2
+                    }
+                ]
+            },
+            options: {
+                maintainAspectRatio: false,
+                scales: {
+                    r: {
+                        angleLines: { color: 'rgba(0, 0, 0, 0.05)' },
+                        grid: { color: 'rgba(0, 0, 0, 0.05)' },
+                        pointLabels: {
+                            font: { size: 11, family: 'sans-serif' },
+                            color: '#475569'
+                        },
+                        ticks: { display: false, min: 0, max: 10 }
+                    }
+                },
+                plugins: {
+                    legend: { position: 'bottom' },
+                    tooltip: standardTooltipConfig
+                }
+            }
+        });
+
+        const ctxOrientation = document.getElementById('orientationChart').getContext('2d');
+        new Chart(ctxOrientation, {
+            type: 'bar',
+            data: {
+                labels: wrapLabels(['Identitas Heteroseksual', 'Identitas Homoseksual', 'Identitas Biseksual / Panseksual', 'Identitas Aseksual']),
+                datasets: [{
+                    label: 'Skala Keberagaman (Ilustrasi Representasi)',
+                    data: [100, 75, 85, 45],
+                    backgroundColor: [
+                        'rgba(139, 92, 246, 0.8)',
+                        'rgba(139, 92, 246, 0.6)',
+                        'rgba(139, 92, 246, 0.4)',
+                        'rgba(139, 92, 246, 0.2)'
+                    ],
+                    borderColor: '#8B5CF6',
+                    borderWidth: 1,
+                    borderRadius: 4
+                }]
+            },
+            options: {
+                maintainAspectRatio: false,
+                indexAxis: 'y',
+                scales: {
+                    x: {
+                        display: false,
+                        grid: { display: false }
+                    },
+                    y: {
+                        grid: { display: false },
+                        ticks: {
+                            font: { size: 12, weight: 'bold' },
+                            color: '#334155'
+                        }
+                    }
+                },
+                plugins: {
+                    legend: { display: false },
+                    tooltip: standardTooltipConfig
+                }
+            }
+        });
+    </script>
+</body>
+</html>
